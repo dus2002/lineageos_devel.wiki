@@ -34,7 +34,8 @@ Here I'll take Gentoo as the Linux standard, as everything and every name I coul
 > * [Maven](https://maven.apache.org/).
 
 ## Now sync the LineageOS Source code
-By typing `repo init -u https://github.com/LineageOS/android.git -b lineage-(LineageOS number's version, like 14.1, or 16.0)` you'll get the code where you opened the terminal's window, so just take advantage of that, and go before to a folder where you want to store the whole build system.
+By typing `repo init -u https://github.com/LineageOS/android.git -b lineage-(LineageOS number's version, like 14.1, or 16.0) && repo sync` you'll get the code where you opened the terminal's window, so just take advantage of that, and go before to a folder where you want to store the whole build system.
+If you want to get all news from the code, just resync the repo, and willl get the news
 
 ### Get the device-tree (device-dependent code)
 From now, most of the times you'll need to pull and compile by yourself the LineageOS code, is due to that your device isn't officially supported by LineageOS, or because you want to do something strange (being more updated, contribute to the code, whatever).
